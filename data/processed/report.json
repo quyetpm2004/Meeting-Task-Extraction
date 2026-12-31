@@ -1,0 +1,50 @@
+{
+  "train_count": 910,
+  "val_count": 50,
+  "test_count": 50,
+  "rejected": {},
+  "by_domain": {
+    "it": 100,
+    "legal": 98,
+    "finance": 107,
+    "hr": 98,
+    "admin": 97,
+    "customer-support": 97,
+    "operations": 103,
+    "sales": 94,
+    "marketing": 101,
+    "hospitality": 14,
+    "retail": 15,
+    "manufacturing": 14,
+    "agriculture": 14,
+    "logistics": 15,
+    "construction": 14,
+    "education": 15,
+    "healthcare": 14
+  },
+  "by_genre": {
+    "minutes-narrative": 227,
+    "minutes-bullets": 221,
+    "minutes-speaker-log": 170,
+    "minutes-english-mom": 186,
+    "minutes-table": 206
+  },
+  "by_length": {
+    "medium": 431,
+    "long": 200,
+    "short": 379
+  },
+  "by_hard_case": {
+    "no-assignee": 153,
+    "assignee-not-in-list": 34,
+    "vague-deadline": 31,
+    "changed-mind": 26,
+    "relative-date": 243,
+    "typos-mixed-english": 28,
+    "nickname": 30,
+    "multi-task-one-person": 61
+  },
+  "empty_meetings": 134,
+  "duplicates_removed": 0,
+  "loaded": 1010
+}

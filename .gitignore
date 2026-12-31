@@ -1,0 +1,15 @@
+.venv/
+checkpoints/
+outputs/
+tools/
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+*.pyc
+*.gguf
+*.safetensors
+
+data/*
+!data/raw/
+!data/processed/
+!data/hard/

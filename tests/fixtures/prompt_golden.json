@@ -1,0 +1,58 @@
+[
+  {
+    "input": {
+      "meeting_date": "2026-11-26",
+      "members": [
+        {
+          "name": "Nguyễn Văn Nam",
+          "role": "backend_dev"
+        },
+        {
+          "name": "Trần Thị Lan",
+          "role": "tester"
+        }
+      ],
+      "task_types": [
+        "feature",
+        "bug",
+        "research"
+      ],
+      "transcript": "Anh Nam sẽ làm API đăng nhập xong trước thứ Sáu tuần sau, gấp nhé."
+    },
+    "expected": "Ngày họp: 2026-11-26 (Thứ Năm/Thursday)\nTuần này: Thứ Hai/Monday 2026-11-23, Thứ Ba/Tuesday 2026-11-24, Thứ Tư/Wednesday 2026-11-25, Thứ Năm/Thursday 2026-11-26, Thứ Sáu/Friday 2026-11-27, Thứ Bảy/Saturday 2026-11-28, Chủ Nhật/Sunday 2026-11-29\nTuần sau: Thứ Hai/Monday 2026-11-30, Thứ Ba/Tuesday 2026-12-01, Thứ Tư/Wednesday 2026-12-02, Thứ Năm/Thursday 2026-12-03, Thứ Sáu/Friday 2026-12-04, Thứ Bảy/Saturday 2026-12-05, Chủ Nhật/Sunday 2026-12-06\nThành viên:\n- Nguyễn Văn Nam (backend_dev)\n- Trần Thị Lan (tester)\nLoại task: feature, bug, research\n\nBiên bản:\nAnh Nam sẽ làm API đăng nhập xong trước thứ Sáu tuần sau, gấp nhé.\n\nTrích xuất công việc dưới dạng JSON."
+  },
+  {
+    "input": {
+      "meeting_date": "2026-12-01",
+      "members": [
+        {
+          "name": "Lê Hoàng Hoa",
+          "role": "member"
+        }
+      ],
+      "task_types": null,
+      "transcript": "Chị Hoa chốt báo cáo tháng trước 15/12."
+    },
+    "expected": "Ngày họp: 2026-12-01 (Thứ Ba/Tuesday)\nTuần này: Thứ Hai/Monday 2026-11-30, Thứ Ba/Tuesday 2026-12-01, Thứ Tư/Wednesday 2026-12-02, Thứ Năm/Thursday 2026-12-03, Thứ Sáu/Friday 2026-12-04, Thứ Bảy/Saturday 2026-12-05, Chủ Nhật/Sunday 2026-12-06\nTuần sau: Thứ Hai/Monday 2026-12-07, Thứ Ba/Tuesday 2026-12-08, Thứ Tư/Wednesday 2026-12-09, Thứ Năm/Thursday 2026-12-10, Thứ Sáu/Friday 2026-12-11, Thứ Bảy/Saturday 2026-12-12, Chủ Nhật/Sunday 2026-12-13\nThành viên:\n- Lê Hoàng Hoa (member)\n\nBiên bản:\nChị Hoa chốt báo cáo tháng trước 15/12.\n\nTrích xuất công việc dưới dạng JSON."
+  },
+  {
+    "input": {
+      "meeting_date": "2026-11-26",
+      "members": [
+        {
+          "name": "Phạm Minh Tuấn",
+          "role": "pm"
+        },
+        {
+          "name": "Đỗ Thu Hà",
+          "role": "designer"
+        }
+      ],
+      "task_types": [
+        "feature"
+      ],
+      "transcript": "Tuấn: Mọi người ok chưa?\nHà: Em sẽ gửi mockup vào ngày mai.\nTuấn: Ok, chốt."
+    },
+    "expected": "Ngày họp: 2026-11-26 (Thứ Năm/Thursday)\nTuần này: Thứ Hai/Monday 2026-11-23, Thứ Ba/Tuesday 2026-11-24, Thứ Tư/Wednesday 2026-11-25, Thứ Năm/Thursday 2026-11-26, Thứ Sáu/Friday 2026-11-27, Thứ Bảy/Saturday 2026-11-28, Chủ Nhật/Sunday 2026-11-29\nTuần sau: Thứ Hai/Monday 2026-11-30, Thứ Ba/Tuesday 2026-12-01, Thứ Tư/Wednesday 2026-12-02, Thứ Năm/Thursday 2026-12-03, Thứ Sáu/Friday 2026-12-04, Thứ Bảy/Saturday 2026-12-05, Chủ Nhật/Sunday 2026-12-06\nThành viên:\n- Phạm Minh Tuấn (pm)\n- Đỗ Thu Hà (designer)\nLoại task: feature\n\nBiên bản:\nTuấn: Mọi người ok chưa?\nHà: Em sẽ gửi mockup vào ngày mai.\nTuấn: Ok, chốt.\n\nTrích xuất công việc dưới dạng JSON."
+  }
+]
